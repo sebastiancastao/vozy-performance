@@ -257,6 +257,20 @@
 
   .insight-list{ display:flex; flex-direction:column; gap:var(--space-4); }
 
+  /* ===== intro summary (prose + bullet recap, ahead of the numbered cards) ===== */
+  .intro-panel{ margin-bottom:var(--space-6); }
+  .intro-lede{ font-family:var(--font-body); color:var(--ink-2); font-size:1.05rem; line-height:1.65; max-width:78ch; }
+  .intro-lede strong{ color:var(--ink); }
+  .intro-list{ list-style:none; margin:var(--space-5) 0 0; padding:0; display:flex; flex-direction:column; gap:var(--space-3); max-width:82ch; }
+  .intro-list li{
+    position:relative; padding-left:var(--space-5); font-family:var(--font-body); color:var(--ink-2);
+    font-size:1rem; line-height:1.6;
+  }
+  .intro-list li::before{
+    content:""; position:absolute; left:0; top:.55em; width:8px; height:2px; background:var(--accent);
+  }
+  .intro-list li strong{ color:var(--ink); font-family:var(--font-ui); font-weight:700; }
+
   .proportion-bar{ display:flex; height:28px; border-radius:8px; overflow:hidden; border:1px solid var(--border); }
   .proportion-bar .seg{ display:flex; align-items:center; justify-content:center; font-family:var(--font-mono); font-size:.72rem; font-weight:600; color:#fff; }
   .proportion-bar .seg.navy{ color:var(--bg); }
@@ -308,6 +322,17 @@
       <span class="tag"><span class="bar"></span>01 · Resumen ejecutivo</span>
       <h2>Cinco lecturas que explican el mes</h2>
       <p class="sub">Cada tarjeta separa lo que muestran los datos de por qué le importa al negocio.</p>
+    </div>
+
+    <div class="intro-panel">
+      <p class="intro-lede"><strong>Tendencia general: positiva.</strong> El mes confirma que la estrategia de contenido comercial no branded está funcionando: el tráfico que crece es el que convierte.</p>
+      <ul class="intro-list">
+        <li><strong>Clics no branded +68%:</strong> los clics no branded pasaron de 135 a 227 en 28 días. Este es el indicador central de la estrategia y su mejor lectura hasta la fecha.</li>
+        <li><strong>CTR global +21%:</strong> el sitio pasó de 0.92% a 1.11% de CTR con menos impresiones de baja calidad. Google está mostrando a Vozy ante audiencias más relevantes y esas audiencias hacen clic.</li>
+        <li><strong>El clúster de cobranza despegó:</strong> "cobranza con ia" subió de posición 7.1 a 4.4 y multiplicó sus clics por casi 5 (9 a 44). El clúster de mayor ROI identificado en el diagnóstico ya rinde resultados medibles.</li>
+        <li><strong>Nueva keyword estrella:</strong> "agendamiento de citas con ia" entró directo a posición 3.1 con 16 clics y un CTR de 94% cuando aparece en zona alta. Nueve keywords no branded entraron al top 10.</li>
+        <li><strong>La conversión acompaña:</strong> la tasa de key events orgánica subió de 9.47% a 10.17%, con más leads generados y más registros exitosos de formulario. El orgánico convierte 5.5 veces mejor que el tráfico directo.</li>
+      </ul>
     </div>
 
     <div class="insight-list">
